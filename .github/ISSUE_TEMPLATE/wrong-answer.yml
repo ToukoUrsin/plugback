@@ -1,0 +1,56 @@
+name: Wrong answer
+description: Plugback gave an answer that is not right, or understood the question wrongly
+title: "Wrong answer: "
+labels: ["wrong answer"]
+body:
+  - type: textarea
+    id: typed
+    attributes:
+      label: What did you type?
+      description: The exact text, with start values and limits.
+      placeholder: "y'' + y = sin(x), y(0) = 1, y'(0) = 0"
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: What came back?
+      description: The answer as text, or the whole output of the command.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: checked
+    attributes:
+      label: Did it say that the answer was checked?
+      options:
+        - Checked
+        - Checked in part (only on a range, or only for some values)
+        - Not checked
+        - I do not know
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it wrong?
+      description: A value of x where it fails, another answer, or a book. A guess is fine too.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you use it?
+      options:
+        - The web page
+        - The command
+        - Python
+        - The MCP server
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: For the page the browser, else the version of Plugback and of Python.
