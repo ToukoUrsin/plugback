@@ -36,7 +36,7 @@ plugback = "plugback.command:main"
 plugback-mcp = "plugback.agent.mcp:main"
 
 [project.urls]
-Homepage = "https://toukoursin.github.io/plugback/"
+Homepage = "https://plugback.pages.dev/"
 Source = "https://github.com/ToukoUrsin/plugback"
 Issues = "https://github.com/ToukoUrsin/plugback/issues"
 

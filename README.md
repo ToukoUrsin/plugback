@@ -5,7 +5,7 @@ checked and what it could not check.
 
 It is free, it runs on your own computer, and nothing you type is sent anywhere.
 
-**Try it in the browser: https://toukoursin.github.io/plugback/** (the first visit fetches about 24 MB; after that it starts in a few seconds)
+**Try it in the browser: https://plugback.pages.dev/** (the first visit fetches about 24 MB; after that it starts in a few seconds)
 
 ## Three examples
 
