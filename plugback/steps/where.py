@@ -72,7 +72,8 @@ def about(lo, hi, var):
     """the same in decimals, when a bound is a multiple of pi or another number that is not a plain decimal"""
     if all(v is None or v.is_Integer or v.is_Float or v.is_Rational and 1000 % v.q == 0 for v in (lo, hi)):
         return ''
-    return ' (about $%s$)' % between(*[None if v is None else sp.Float(sp.N(v, 12), 10) for v in (lo, hi)], var)
+    t = between(*[None if v is None else sp.Float(sp.N(v, 12), 10) for v in (lo, hi)], var)
+    return ' (about $%s$)' % t if t != between(lo, hi, var) else ''
 
 
 def logic(text):
