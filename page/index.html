@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; worker-src 'self'; connect-src 'self'; font-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Plugback: differential equations and integrals, solved and checked</title>
+<meta name="description" content="Solves differential equations and integrals step by step. Every answer is put back into the equation. Free, runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Plugback">
+<meta property="og:description" content="Solves differential equations and integrals step by step. Every answer is put back into the equation. Free, runs in your browser.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="style.css?v=__V__">
+<script defer src="katex/katex.min.js"></script>
+<script defer src="app.js?v=__V__"></script>
+</head>
+<body>
+<main>
+<header>
+<h1>Plugback</h1>
+<p>Solves differential equations and integrals, with steps. Every answer is put back into the equation.</p>
+</header>
+
+<form id="form" autocomplete="off">
+<label for="q">Equation or integral</label>
+<textarea id="q" rows="2" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="go" aria-describedby="hint" placeholder="y'' + y = sin(x), y(0) = 1, y'(0) = 0"></textarea>
+<div id="keys" role="group" aria-label="Insert a sign"></div>
+<div id="seen" aria-live="polite"><p id="hint">Write y' or dy/dx for a derivative, int … dx for an integral. Start values after a comma.</p></div>
+<div class="row">
+<button id="go" type="submit">Solve</button>
+<label class="limit">Time limit <select id="limit"><option>10</option><option selected>30</option><option>60</option></select> s</label>
+<p id="state" role="status"></p>
+</div>
+<div id="bar" hidden><i></i></div>
+</form>
+
+<section id="out" aria-live="polite" hidden></section>
+
+<section id="examples">
+<h2>Try one</h2>
+<ul></ul>
+</section>
+
+<footer>
+<p>Free and experimental. Answers can be wrong. “Checked” means tested with numbers, not proved.</p>
+<p>The solver runs inside this page. What you type is not sent anywhere. No account, no cookies, no tracking, nothing loaded from other sites. The first visit fetches about 24 MB.</p>
+<p class="links"><a href="https://github.com/ToukoUrsin/plugback">Source code</a> <a id="report" href="https://github.com/ToukoUrsin/plugback/issues/new">Report a wrong answer</a> <a href="NOTICE.txt">Parts and licences</a></p>
+</footer>
+</main>
+<noscript><p>This page needs JavaScript: the solver runs in your browser.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,38 @@
+This page is put together from separate programs. Each keeps its own licence; the full texts lie in the folder licences/.
+
+Plugback (the solver, the reader, the steps, this page)
+    MIT licence, Copyright (c) 2026 Touko Ursin. Texts: licences/plugback--LICENSE.txt and licences/plugback--NOTICE.txt (with the notice of Rubi, MIT).
+    Source: https://github.com/ToukoUrsin/plugback
+
+Pyodide 314.0.8 (pyodide.mjs, pyodide.asm.mjs, pyodide.asm.wasm, pyodide-lock.json, python_stdlib.zip)
+    Mozilla Public License 2.0. Unchanged (pyodide.asm.wasm is stored compressed, as pyodide.asm.wasm.zipgz). Source: https://github.com/pyodide/pyodide
+    It contains CPython 3.14.2 and its standard library: Python Software Foundation License. Source: https://www.python.org
+    Small libraries that CPython is built with (zlib, bzip2, libffi, expat, mpdecimal and others) are inside too; their terms stand at
+    https://docs.python.org/3.14/license.html and in the build recipes of Pyodide.
+
+SymPy 1.14.0 (lib/sympy.zipgz)
+    BSD 3-clause. Source text unchanged; the modules used at the start are compiled ahead, the test folders are left out.
+    Source: https://github.com/sympy/sympy   The plan for integrals by hand comes from its module manualintegrate.
+
+mpmath 1.4.1 (lib/mpmath.zipgz)
+    BSD 3-clause. Source text unchanged, compiled ahead. Source: https://github.com/mpmath/mpmath
+
+python-flint 0.9.0 (lib/python_flint-0.9.0-...-wasm32.whl)
+    MIT licence for python-flint itself. The file is the unchanged release from https://pypi.org/project/python-flint/ and contains, as separate
+    libraries that can be exchanged (python_flint.libs/libflint.so, libgmp.so, libmpfr.so):
+        FLINT 3.6.0   GNU Lesser General Public License 3 or later   https://flintlib.org
+        GMP 6.3.0     GNU Lesser General Public License 3 or later (or GPL 2 or later)   https://gmplib.org
+        MPFR 4.2.2    GNU Lesser General Public License 3 or later   https://www.mpfr.org
+    The unchanged source of these three libraries, as their authors publish it:
+        https://flintlib.org/download/flint-3.6.0.tar.gz
+        https://gmplib.org/download/gmp/gmp-6.3.0.tar.xz
+        https://www.mpfr.org/mpfr-4.2.2/mpfr-4.2.2.tar.xz
+    and the scripts and patches with which python-flint builds them: https://github.com/flintlib/python-flint/tree/0.9.0
+    To use another version of these libraries, put another wheel of the same name into the folder lib/.
+
+NumPy 2.4.6 (lib/numpy-2.4.6-...-wasm32.whl)
+    BSD 3-clause, with parts under other permissive licences named in its licence file. Unchanged. Loaded only when a method asks for it.
+    Source: https://github.com/numpy/numpy
+
+KaTeX 0.19.2 (katex/)
+    MIT licence. Unchanged. Its fonts: SIL Open Font License 1.1. Source: https://github.com/KaTeX/KaTeX
